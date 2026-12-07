@@ -1,0 +1,4 @@
+/build/
+.cursor/
+*.apk
+*.keystore
